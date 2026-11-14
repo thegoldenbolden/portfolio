@@ -2,7 +2,7 @@ export const socials = [
   {
     name: "Github",
     label: "Jacob on Github",
-    href: "https://github.com/auwanna",
+    href: "https://github.com/thegoldenbolden",
   },
   {
     name: "Spotify",
@@ -12,6 +12,6 @@ export const socials = [
   {
     name: "Twitch",
     label: "Jacob on Twitch",
-    href: "https://twitch.tv/auwanna",
+    href: "https://twitch.tv/thegoldenbolden",
   },
 ] as const;
